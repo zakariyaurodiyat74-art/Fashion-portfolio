@@ -2,537 +2,421 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Crown & Needle Nigerian Fashion Designer. Handmade Ankara, English dresses, hijabs, jilbabs, school uniforms and bespoke outfits.">
-
-    <title>Crown & Needle | Nigerian Fashion Designer</title>
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crown & Needle | Fashion Designer</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 </head>
-
 <body>
 
-    <!-- NAVIGATION -->
-    <header>
-        <nav class="navbar">
-
-            <a href="#home" class="logo">
-                CROWN <span>& NEEDLE</span>
-                <small>FASHION DESIGNER</small>
-            </a>
-
-            <button class="menu-toggle" id="menuToggle"
-                aria-label="Open menu" aria-expanded="false">
-                ☰
-            </button>
-
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#collections">Collections</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-
-        </nav>
-    </header>
-
-
-    <!-- HERO SECTION -->
-    <section class="hero" id="home">
-
-        <div class="hero-content">
-
-            <p class="welcome">WELCOME TO CROWN & NEEDLE</p>
-
-            <h1>
-                Beauty in Every
-                <span>Stitch.</span>
-                Elegance in Every Design.
-            </h1>
-
-            <p class="hero-text">
-                We create beautiful handmade Nigerian fashion
-                with creativity, quality fabrics and excellent
-                finishing. From Ankara and English dresses to
-                elegant hijabs, full jilbabs and school uniforms,
-                every outfit is carefully crafted.
-            </p>
-
-            <div class="hero-buttons">
-
-                <a href="#collections" class="btn primary-btn">
-                    Explore Our Designs
-                </a>
-
-                <a href="#contact" class="btn outline-btn">
-                    Place an Order
-                </a>
-
-            </div>
-
-        </div>
-
-        <div class="hero-image">
-            <img src="images/hero-fashion.jpg"
-                alt="Handmade Nigerian fashion displayed on a faceless mannequin">
-        </div>
-
-    </section>
-
-
-    <!-- ABOUT SECTION -->
-    <section class="about section" id="about">
-
-        <div class="about-image">
-            <img src="images/ankara-1.jpg"
-                alt="Beautiful handmade Ankara dress on a headless mannequin">
-        </div>
-
-        <div class="about-content">
-
-            <p class="section-label">OUR STORY</p>
-
-            <h2>Fashion Made With Creativity and Passion</h2>
-
-            <p>
-                Welcome to Crown & Needle Fashion Designer,
-                where creativity meets craftsmanship.
-            </p>
-
-            <p>
-                We specialise in creating beautiful handmade
-                outfits that combine Nigerian fashion, modern
-                styles and elegant finishing.
-            </p>
-
-            <p>
-                Whether you need an Ankara outfit, an English
-                dress, a beautiful hijab, a full jilbab,
-                a school uniform or a special occasion outfit,
-                we bring your ideas to life.
-            </p>
-
-            <a href="#contact" class="btn primary-btn">
-                Discover Our Services
-            </a>
-
-        </div>
-
-    </section>
-
-
-    <!-- COLLECTIONS -->
-    <section class="collections section" id="collections">
-
-        <div class="section-heading">
-
-            <p class="section-label">OUR FASHION PORTFOLIO</p>
-
-            <h2>Explore Our Beautiful Collections</h2>
-
-            <p>
-                Discover different clothing styles carefully
-                designed and tailored with attention to detail.
-            </p>
-
-        </div>
-
-
-        <!-- FILTER BUTTONS -->
-        <div class="filter-buttons">
-
-            <button class="filter-btn active" data-filter="all">
-                All Designs
-            </button>
-
-            <button class="filter-btn" data-filter="ankara">
-                Ankara
-            </button>
-
-            <button class="filter-btn" data-filter="english">
-                English Dresses
-            </button>
-
-            <button class="filter-btn" data-filter="hijab">
-                Hijab Styles
-            </button>
-
-            <button class="filter-btn" data-filter="jilbab">
-                Full Jilbab
-            </button>
-
-            <button class="filter-btn" data-filter="uniform">
-                School Uniforms
-            </button>
-
-            <button class="filter-btn" data-filter="traditional">
-                Traditional Wear
-            </button>
-
-            <button class="filter-btn" data-filter="children">
-                Children's Wear
-            </button>
-
-        </div>
-
-
-        <!-- FASHION GALLERY -->
-        <div class="gallery">
-
-            <!-- ANKARA -->
-            <div class="gallery-item" data-category="ankara">
-                <img src="images/ankara-1.jpg"
-                    alt="Ankara peplum gown displayed on headless mannequin">
-                <div class="gallery-info">
-                    <h3>Ankara Peplum Gown</h3>
-                    <p>Elegant African handmade design</p>
-                </div>
-            </div>
-
-            <div class="gallery-item" data-category="ankara">
-                <img src="images/ankara-2.jpg"
-                    alt="Ankara skirt and blouse on faceless mannequin">
-                <div class="gallery-info">
-                    <h3>Ankara Skirt and Blouse</h3>
-                    <p>Beautiful traditional combination</p>
-                </div>
-            </div>
-
-            <div class="gallery-item" data-category="ankara">
-                <img src="images/ankara-3.jpg"
-                    alt="Ankara two piece outfit displayed without a face">
-                <div class="gallery-info">
-                    <h3>Ankara Two-Piece</h3>
-                    <p>Modern African fashion</p>
-                </div>
-            </div>
-
-
-            <!-- ENGLISH DRESSES -->
-            <div class="gallery-item" data-category="english">
-                <img src="images/english-1.jpg"
-                    alt="Elegant English dinner gown on headless mannequin">
-                <div class="gallery-info">
-                    <h3>Elegant Dinner Gown</h3>
-                    <p>Classy occasion wear</p>
-                </div>
-            </div>
-
-            <div class="gallery-item" data-category="english">
-                <img src="images/english-2.jpg"
-                    alt="Corporate English dress on headless mannequin">
-                <div class="gallery-info">
-                    <h3>Corporate Dress</h3>
-                    <p>Smart and sophisticated</p>
-                </div>
-            </div>
-
-            <div class="gallery-item" data-category="english">
-                <img src="images/english-3.jpg"
-                    alt="Beautiful casual English dress displayed without face">
-                <div class="gallery-info">
-                    <h3>Casual English Dress</h3>
-                    <p>Simple and stylish</p>
-                </div>
-            </div>
-
-
-            <!-- HIJAB STYLES -->
-            <div class="gallery-item" data-category="hijab">
-                <img src="images/hijab-1.jpg"
-                    alt="Beautiful modest hijab outfit on faceless mannequin">
-                <div class="gallery-info">
-                    <h3>Classic Hijab Style</h3>
-                    <p>Simple and elegant modest wear</p>
-                </div>
-            </div>
-
-            <div class="gallery-item" data-category="hijab">
-                <img src="images/hijab-2.jpg"
-                    alt="Beautiful layered hijab outfit without visible face">
-                <div class="gallery-info">
-                    <h3>Layered Hijab Style</h3>
-                    <p>Beautiful matching outfit</p>
-                </div>
-            </div>
-
-            <div class="gallery-item" data-category="hijab">
-                <img src="images/hijab-3.jpg"
-                    alt="Luxury hijab and matching modest outfit on mannequin">
-                <div class="gallery-info">
-                    <h3>Luxury Hijab Collection</h3>
-                    <p>Graceful modest fashion</p>
-                </div>
-            </div>
-
-
-            <!-- FULL JILBAB -->
-            <div class="gallery-item" data-category="jilbab">
-                <img src="images/jilbab-1.jpg"
-                    alt="Full length flowing jilbab on headless mannequin">
-                <div class="gallery-info">
-                    <h3>Full-Length Jilbab</h3>
-                    <p>Comfortable and graceful</p>
-                </div>
-            </div>
-
-            <div class="gallery-item" data-category="jilbab">
-                <img src="images/jilbab-2.jpg"
-                    alt="Elegant flowing modest abaya without a face">
-                <div class="gallery-info">
-                    <h3>Elegant Abaya</h3>
-                    <p>Beautiful flowing design</p>
-                </div>
-            </div>
-
-            <div class="gallery-item" data-category="jilbab">
-                <img src="images/jilbab-3.jpg"
-                    alt="Modest full jilbab outfit on mannequin">
-                <div class="gallery-info">
-                    <h3>Premium Jilbab</h3>
-                    <p>Beautiful modest collection</p>
-                </div>
-            </div>
-
-
-            <!-- SCHOOL UNIFORMS -->
-            <div class="gallery-item" data-category="uniform">
-                <img src="images/uniform-1.jpg"
-                    alt="Neatly tailored Nigerian school uniform on mannequin">
-                <div class="gallery-info">
-                    <h3>Primary School Uniform</h3>
-                    <p>Neat and comfortable</p>
-                </div>
-            </div>
-
-            <div class="gallery-item" data-category="uniform">
-                <img src="images/uniform-2.jpg"
-                    alt="Secondary school uniform displayed on dress forms">
-                <div class="gallery-info">
-                    <h3>Secondary School Uniform</h3>
-                    <p>Quality school tailoring</p>
-                </div>
-            </div>
-
-
-            <!-- TRADITIONAL WEAR -->
-            <div class="gallery-item" data-category="traditional">
-                <img src="images/aso-oke-1.jpg"
-                    alt="Beautiful Nigerian Aso-oke traditional outfit without a face">
-                <div class="gallery-info">
-                    <h3>Aso-Oke Collection</h3>
-                    <p>Traditional Nigerian elegance</p>
-                </div>
-            </div>
-
-            <div class="gallery-item" data-category="traditional">
-                <img src="images/lace-1.jpg"
-                    alt="Beautiful handmade Nigerian lace outfit on mannequin">
-                <div class="gallery-info">
-                    <h3>Lace Occasion Wear</h3>
-                    <p>Special occasion fashion</p>
-                </div>
-            </div>
-
-
-            <!-- CHILDREN'S WEAR -->
-            <div class="gallery-item" data-category="children">
-                <img src="images/children-1.jpg"
-                    alt="Beautiful children's handmade clothing displayed on small mannequins">
-                <div class="gallery-info">
-                    <h3>Children's Collection</h3>
-                    <p>Beautiful outfits for little ones</p>
-                </div>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- SERVICES -->
-    <section class="services section" id="services">
-
-        <div class="section-heading">
-
-            <p class="section-label">WHAT WE OFFER</p>
-
-            <h2>Our Fashion Services</h2>
-
-            <p>
-                From your choice of fabric to the final stitch,
-                we pay attention to every detail.
-            </p>
-
-        </div>
-
-
-        <div class="service-container">
-
-            <div class="service-card">
-                <div class="service-icon">✂</div>
-                <h3>Custom Tailoring</h3>
-                <p>Outfits carefully made to your measurements.</p>
-            </div>
-
-            <div class="service-card">
-                <div class="service-icon">👗</div>
-                <h3>Dress Designing</h3>
-                <p>Beautiful Ankara and English dress designs.</p>
-            </div>
-
-            <div class="service-card">
-                <div class="service-icon">🧕</div>
-                <h3>Modest Fashion</h3>
-                <p>Hijabs, jilbabs, abayas and modest outfits.</p>
-            </div>
-
-            <div class="service-card">
-                <div class="service-icon">🎓</div>
-                <h3>School Uniforms</h3>
-                <p>Neatly sewn uniforms for schools and students.</p>
-            </div>
-
-            <div class="service-card">
-                <div class="service-icon">🪡</div>
-                <h3>Traditional Outfits</h3>
-                <p>Aso-oke, lace and beautiful occasion outfits.</p>
-            </div>
-
-            <div class="service-card">
-                <div class="service-icon">🌸</div>
-                <h3>Children's Wear</h3>
-                <p>Lovely and comfortable children's clothing.</p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- CALL TO ACTION -->
-    <section class="cta">
-
-        <p class="section-label">YOUR STYLE, OUR CRAFT</p>
-
-        <h2>Let's Create Something Beautiful</h2>
-
-        <p>
-            Have a particular design in mind?
-            Bring your ideas and let us create an outfit
-            that reflects your personal style.
-        </p>
-
-        <a href="#contact" class="btn primary-btn">
-            Make an Enquiry
-        </a>
-
-    </section>
-
-
-    <!-- CONTACT -->
-    <section class="contact section" id="contact">
-
-        <div class="section-heading">
-
-            <p class="section-label">CONTACT US</p>
-
-            <h2>Let's Make Your Fashion Dreams Come True</h2>
-
-            <p>
-                Contact us for enquiries, custom designs
-                and clothing orders.
-            </p>
-
-        </div>
-
-
-        <div class="contact-container">
-
-            <div class="contact-details">
-
-                <h3>Crown & Needle Fashion Designer</h3>
-
-                <p>
-                    <strong>Location:</strong>
-                    Ile-Ife and Ede, Osun State, Nigeria
-                </p>
-
-                <p>
-                    <strong>Phone:</strong>
-                    +2347047034534
-                </p>
-
-                <p>
-                    <strong>Services:</strong>
-                    Custom sewing, fashion designing and clothing orders
-                </p>
-
-                <a href="https://wa.me/234704 703 4534"
-                   target="_blank"
-                   rel="noopener"
-                   class="btn primary-btn">
-                    Chat on WhatsApp
-                </a>
-
-            </div>
-
-
-            <form id="contactForm">
-
-                <input type="text" id="customerName"
-                    placeholder="Your Full Name" required>
-
-                <input type="email" id="customerEmail"
-                    placeholder="Your Email Address" required>
-
-                <select id="customerCategory" required>
-                    <option value="">Select Clothing Category</option>
-                    <option>Ankara Styles</option>
-                    <option>English Dresses</option>
-                    <option>Hijab Styles</option>
-                    <option>Full Jilbab</option>
-                    <option>School Uniforms</option>
-                    <option>Traditional Outfits</option>
-                    <option>Children's Wear</option>
-                    <option>Other Custom Designs</option>
-                </select>
-
-                <textarea id="customerMessage"
-                    rows="5"
-                    placeholder="Describe the outfit you want..."
-                    required></textarea>
-
-                <button type="submit" class="btn primary-btn">
-                    Send Enquiry
-                </button>
-
-            </form>
-
-        </div>
-
-    </section>
-
-
-    <!-- FOOTER -->
-    <footer>
-
-        <h3>CROWN & NEEDLE</h3>
-
-        <p>Handmade With Love. Designed With Elegance.</p>
-
-        <p class="copyright">
-            &copy; <span id="year"></span>
-            Crown & Needle Fashion Designer.
-            All Rights Reserved.
-        </p>
-
-    </footer>
-
-
-    <script src="script.js"></script>
-
+<header class="header">
+  <a href="#home" class="logo">
+    <span class="crown">♛</span>
+    <span>
+      <strong>CROWN & NEEDLE</strong>
+      <small>FASHION DESIGNER</small>
+    </span>
+  </a>
+
+  <button class="menu-toggle" id="menu-toggle">☰</button>
+
+  <nav id="navigation">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+    <a href="#contact" class="nav-button">Get In Touch</a>
+  </nav>
+</header>
+
+<!-- HOME PAGE -->
+<section class="hero" id="home">
+  <div class="hero-text">
+    <p class="small-title">CRAFTED WITH PASSION</p>
+    <h1>Beauty in Every <em>Stitch.</em></h1>
+    <h2>Elegance in Every Design.</h2>
+
+    <p>
+      We create beautiful handmade Nigerian fashion
+      with creativity, quality fabrics and excellent
+      finishing.
+    </p>
+
+    <a href="#gallery" class="button">Explore Our Designs →</a>
+  </div>
+
+  <div class="hero-image">
+    <img src="images/hero-dress.jpg" alt="Beautiful Ankara fashion design">
+  </div>
+</section>
+
+<!-- COLLECTIONS -->
+
+<!-- OUR PREVIOUS WORKS / PORTFOLIO -->
+<section class="portfolio section" id="gallery">
+
+  <div class="section-heading">
+    <p class="small-title">OUR CREATIVE COLLECTION</p>
+    <h2>Explore Our Previous Works</h2>
+    <p>
+      A collection of beautiful outfits carefully designed
+      and sewn with creativity, passion and perfection.
+    </p>
+  </div>
+
+  <!-- PORTFOLIO CATEGORY BUTTONS -->
+  <div class="portfolio-filters">
+    <button class="filter-btn active" data-filter="all">All Designs</button>
+    <button class="filter-btn" data-filter="ankara">Ankara</button>
+    <button class="filter-btn" data-filter="english">English Dresses</button>
+    <button class="filter-btn" data-filter="jilbab">Full Jilbab</button>
+    <button class="filter-btn" data-filter="hijab">Hijab Styles</button>
+    <button class="filter-btn" data-filter="uniform">School Uniforms</button>
+    <button class="filter-btn" data-filter="traditional">Traditional</button>
+  </div>
+
+  <!-- PORTFOLIO IMAGES -->
+  <div class="portfolio-grid">
+
+    <div class="portfolio-item" data-category="ankara">
+      <img src="images/ankara-1.jpg" alt="Ankara gown design">
+      <div class="portfolio-overlay">
+        <h3>Ankara Elegance</h3>
+        <p>Our previous design</p>
+        <button class="view-image">View Design ↗</button>
+      </div>
+    </div>
+
+    <div class="portfolio-item" data-category="english">
+      <img src="images/english-1.jpg" alt="English dress design">
+      <div class="portfolio-overlay">
+        <h3>English Dress</h3>
+        <p>Elegant occasion outfit</p>
+        <button class="view-image">View Design ↗</button>
+      </div>
+    </div>
+
+    <div class="portfolio-item" data-category="jilbab">
+      <img src="images/jilbab-1.jpg" alt="Full jilbab design">
+      <div class="portfolio-overlay">
+        <h3>Full Jilbab</h3>
+        <p>Beautiful modest fashion</p>
+        <button class="view-image">View Design ↗</button>
+      </div>
+    </div>
+
+    <div class="portfolio-item" data-category="hijab">
+      <img src="images/hijab-1.jpg" alt="Elegant hijab style">
+      <div class="portfolio-overlay">
+        <h3>Elegant Hijab</h3>
+        <p>Beautiful hijab styling</p>
+        <button class="view-image">View Design ↗</button>
+      </div>
+    </div>
+
+    <div class="portfolio-item" data-category="uniform">
+      <img src="images/nursery-uniform.jpg" alt="Nursery school uniform">
+      <div class="portfolio-overlay">
+        <h3>Nursery Uniform</h3>
+        <p>Comfortable school wear</p>
+        <button class="view-image">View Design ↗</button>
+      </div>
+    </div>
+
+    <div class="portfolio-item" data-category="uniform">
+      <img src="images/primary-uniform.jpg" alt="Primary school uniform">
+      <div class="portfolio-overlay">
+        <h3>Primary Uniform</h3>
+        <p>Neatly tailored uniforms</p>
+        <button class="view-image">View Design ↗</button>
+      </div>
+    </div>
+
+    <div class="portfolio-item" data-category="uniform">
+      <img src="images/secondary-uniform.jpg" alt="Secondary school uniform">
+      <div class="portfolio-overlay">
+        <h3>Secondary Uniform</h3>
+        <p>Smart and elegant uniforms</p>
+        <button class="view-image">View Design ↗</button>
+      </div>
+    </div>
+
+    <div class="portfolio-item" data-category="jilbab">
+      <img src="images/jilbab-2.jpg" alt="Another full jilbab design">
+      <div class="portfolio-overlay">
+        <h3>Luxury Jilbab</h3>
+        <p>Modest fashion collection</p>
+        <button class="view-image">View Design ↗</button>
+      </div>
+    </div>
+
+    <div class="portfolio-item" data-category="hijab">
+      <img src="images/hijab-2.jpg" alt="Another hijab style">
+      <div class="portfolio-overlay">
+        <h3>Classic Hijab</h3>
+        <p>Elegant hijab collection</p>
+        <button class="view-image">View Design ↗</button>
+      </div>
+    </div>
+
+    <div class="portfolio-item" data-category="traditional">
+      <img src="images/traditional-1.jpg" alt="Traditional Nigerian outfit">
+      <div class="portfolio-overlay">
+        <h3>Traditional Outfit</h3>
+        <p>Beautiful cultural fashion</p>
+        <button class="view-image">View Design ↗</button>
+      </div>
+    </div>
+
+  </div>
+
+  <p class="portfolio-note">
+    Every design tells a story. Let us create yours.
+  </p>
+
+</section>
+
+<!-- IMAGE VIEWER -->
+<div class="image-modal" id="image-modal">
+  <button class="modal-close" id="modal-close"
+    aria-label="Close image viewer">&times;</button>
+
+  <button class="modal-prev" id="modal-prev"
+    aria-label="Previous image">&#10094;</button>
+
+  <img src="" id="modal-image" alt="Fashion design preview">
+
+  <button class="modal-next" id="modal-next"
+    aria-label="Next image">&#10095;</button>
+
+  <p id="modal-caption"></p>
+</div>
+
+
+<!-- ABOUT PAGE -->
+<section class="about section" id="about">
+
+  <div class="about-image">
+    <img src="images/fabric-detail.jpg" alt="Beautiful fashion fabrics">
+  </div>
+
+  <div class="about-text">
+    <p class="small-title">OUR STORY</p>
+
+    <h2>Fashion Made With
+      <em>Creativity</em> and Passion
+    </h2>
+
+    <p>
+      Welcome to Crown & Needle Fashion Designer,
+      where creativity meets craftsmanship.
+    </p>
+
+    <p>
+      We specialise in creating beautiful handmade
+      outfits that combine Nigerian fashion, modern
+      styles and elegant finishing.
+    </p>
+
+    <p>
+      Whether you need an Ankara outfit, an English
+      dress, a beautiful hijab, a full jilbab, a school
+      uniform or a special occasion outfit, we bring
+      your ideas to life.
+    </p>
+
+    <div class="mission">
+      <h3>✦ Our Mission</h3>
+      <p>
+        To provide stylish, high-quality and affordable
+        fashion that brings confidence and elegance
+        to everyone.
+      </p>
+    </div>
+
+    <div class="mission">
+      <h3>◎ Our Vision</h3>
+      <p>
+        To be a leading fashion brand known for
+        creativity, quality and style.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- SERVICES PAGE -->
+<section class="services section" id="services">
+
+  <div class="services-banner">
+    <div>
+      <p class="small-title">WHAT WE OFFER</p>
+      <h2>Our Fashion <em>Services</em></h2>
+      <p>
+        From your choice of fabric to the final stitch,
+        we pay attention to every detail.
+      </p>
+    </div>
+    <div class="scissors">✂</div>
+  </div>
+
+  
+<div class="service-grid">
+
+  <div class="service-card">
+    <span>✂</span>
+    <h3>Custom Tailoring</h3>
+    <p>Beautiful outfits carefully made to your measurements.</p>
+  </div>
+
+  <div class="service-card">
+    <span>👗</span>
+    <h3>Dress Designing</h3>
+    <p>Beautiful Ankara and English dress designs.</p>
+  </div>
+
+  <div class="service-card">
+    <span>🧕</span>
+    <h3>Full Jilbab Collection</h3>
+    <p>Elegant, comfortable and beautifully tailored full jilbabs.</p>
+  </div>
+
+  <div class="service-card">
+    <span>✨</span>
+    <h3>Different Hijab Styles</h3>
+    <p>Beautiful hijab styles, matching colours and elegant designs.</p>
+  </div>
+
+  <div class="service-card">
+    <span>🎓</span>
+    <h3>School Uniforms</h3>
+    <p>Nursery, primary and secondary school uniforms.</p>
+  </div>
+
+  <div class="service-card">
+    <span>🪡</span>
+    <h3>Traditional Outfits</h3>
+    <p>Aso-oke, lace and beautiful occasion outfits.</p>
+  </div>
+
+  <div class="service-card">
+    <span>🌸</span>
+    <h3>Children's Wear</h3>
+    <p>Lovely and comfortable children's clothing.</p>
+  </div>
+
+</div>
+
+
+    <div class="service-card">
+      <span>✿</span>
+      <h3>Children's Wear</h3>
+      <p>Lovely and comfortable children's clothing.</p>
+    </div>
+
+  </div>
+
+  <div class="center">
+    <a href="#contact" class="button">Get Your Design Today →</a>
+  </div>
+</section>
+
+<!-- CONTACT PAGE -->
+<section class="contact section" id="contact">
+
+  <div class="contact-banner">
+    <p class="small-title">LET'S CREATE SOMETHING BEAUTIFUL</p>
+    <h2>Let's Make Your Fashion Dreams
+      <em>Come True</em>
+    </h2>
+    <p>
+      Contact us for enquiries, custom designs
+      and clothing orders.
+    </p>
+  </div>
+
+  <div class="contact-container">
+
+    <div class="contact-info">
+      <h3>Crown & Needle Fashion Designer</h3>
+
+      <p>
+        <strong>Location:</strong>
+        Ile-Ife and Ede, Osun State, Nigeria
+      </p>
+
+      <p>
+        <strong>Phone:</strong>
+        +2347047034534
+      </p>
+
+      <p>
+        <strong>Services:</strong>
+        Custom sewing, fashion designing
+        and clothing orders.
+      </p>
+
+      <a href="https://wa.me/2347047034534"
+         class="button" target="_blank">
+        ☎ Chat on WhatsApp
+      </a>
+    </div>
+
+    <form id="contact-form">
+
+      <input type="text" id="name"
+        placeholder="Your Full Name" required>
+
+      <input type="email" id="email"
+        placeholder="Your Email Address" required>
+
+      <select id="category" required>
+        <option value="">Select Clothing Category</option>
+        <option>Custom Tailoring</option>
+        <option>Ankara Dress</option>
+        <option>English Dress</option>
+        <option>Modest Fashion</option>
+        <option>School Uniforms</option>
+        <option>Traditional Outfits</option>
+        <option>Children's Wear</option>
+      </select>
+
+      <textarea id="message"
+        placeholder="Describe the outfit you want..."
+        rows="5" required></textarea>
+
+      <button type="submit" class="button">
+        Send Enquiry →
+      </button>
+
+      <p id="form-message"></p>
+
+    </form>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">
+    <span class="crown">♛</span>
+    <div>
+      <strong>CROWN & NEEDLE</strong>
+      <small>FASHION DESIGNER</small>
+    </div>
+  </div>
+
+  <p class="footer-tagline">Fashion with Passion</p>
+
+  <p class="copyright">
+    © <span id="year"></span>
+    Crown & Needle Fashion Designer.
+    All Rights Reserved.
+  </p>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
